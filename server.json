@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.domailfix/domailfix-mcp",
+  "title": "Domailfix: Email Finder and Verifier",
+  "description": "Verify email addresses and find work emails without sending mail. Bulk lists and email formats.",
+  "version": "1.0.0",
+  "websiteUrl": "https://domailfix.com/mcp-server",
+  "repository": {
+    "url": "https://github.com/domailfix/domailfix-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://domailfix.achivix.com/mcp"
+    }
+  ]
+}

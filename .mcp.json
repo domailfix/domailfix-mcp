@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "domailfix": {
+      "type": "http",
+      "url": "https://domailfix.achivix.com/mcp",
+      "headers": { "Authorization": "Bearer ${DOMAILFIX_API_KEY}" }
+    }
+  }
+}
