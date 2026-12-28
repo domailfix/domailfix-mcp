@@ -1,0 +1,22 @@
+# Lists this server in the official MCP Registry. No password or key is needed: GitHub proves who you are.
+# To run it: Actions > Publish to the MCP Registry > Run workflow.
+# For an update, raise "version" in server.json first: each version can be published only once.
+name: Publish to the MCP Registry
+on:
+  workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Get the publisher
+        run: curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      - name: Check server.json
+        run: ./mcp-publisher validate
+      - name: Sign in with GitHub
+        run: ./mcp-publisher login github-oidc
+      - name: Publish
+        run: ./mcp-publisher publish
