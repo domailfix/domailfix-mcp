@@ -1,5 +1,7 @@
 # Domailfix MCP server: email verifier and email finder for AI agents
 
+[Domailfix on Glama](https://glama.ai/mcp/connectors/io.github.domailfix/domailfix-mcp) · [Website](https://domailfix.com/mcp-server) · [Docs](https://domailfix.com/docs)
+
 Give Claude, Cursor, VS Code, n8n or your own AI agent the tools to **verify email addresses** and **find work emails**. No email is ever sent to the addresses you check.
 
 - **Server URL:** `https://domailfix.achivix.com/mcp`
